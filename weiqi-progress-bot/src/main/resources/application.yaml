@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: weiqi-progress-bot
+  profiles:
+    active: ${SPRING_PROFILES_ACTIVE:dev}
+
+weiqi:
+  site:
+    url: https://www.101weiqi.com
+    login-path: /login
+    timeout: 30000
+
+twitter:
+  api:
+    consumer-key: ${TWITTER_CONSUMER_KEY:}
+    consumer-secret: ${TWITTER_CONSUMER_SECRET:}
+    access-token: ${TWITTER_ACCESS_TOKEN:}
+    access-token-secret: ${TWITTER_ACCESS_TOKEN_SECRET:}
+
+logging:
+  level:
+    com.example.weiqi_progress_bot: INFO
+    root: WARN
